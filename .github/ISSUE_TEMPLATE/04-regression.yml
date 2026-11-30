@@ -52,6 +52,15 @@ body:
       placeholder: e.g., 202311 or Git SHA
     validations:
       required: true
+  
+  - type: input
+    id: tc-reg-introducing-pr
+    attributes:
+      label: PR that introduced the regression
+      description: Provide the full URL of the pull request that introduced this regression.
+      placeholder: e.g., https://github.com/sonic-net/sonic-mgmt/pull/12345
+    validations:
+      required: true
 
   - type: textarea
     id: tc-reg-str
